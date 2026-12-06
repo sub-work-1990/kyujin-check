@@ -8,7 +8,7 @@ export const SITE = {
   priceMonthly: 980,
   priceYearly: 9800,
   /** 1か月あたりのAIチェック回数（無料・有料） */
-  limits: { free: 3, paid: 100 },
+  limits: { free: 3, paid: 30 },
   serviceSummary:
     '本サービスは、利用者が入力した求人票・求人広告の文章を、AIおよび簡易ルールにより職業安定法、労働施策総合推進法、男女雇用機会均等法等の公開されている基準に照らして確認し、注意が必要な表現・記載漏れの可能性と修正案を提示するものです。',
   disclaimer:
